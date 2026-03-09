@@ -1,0 +1,110 @@
+{
+  "valid_input": {
+    "firstName": "jp",
+    "lastName": "jp",
+    "email": "jp@gmail.com",
+    "password": "Jp1234567890"
+  },
+  "duplicate_email": {
+    "firstName": "job",
+    "lastName": "kub",
+    "email": "jobza_eiei@gmail.com",
+    "password": "Job123456789"
+  },
+  "invalid_required_field_empty": {
+    "firstName": "",
+    "lastName": "",
+    "email": "",
+    "password": ""
+  },
+  "invalid_firstname_empty": {
+    "firstName": "",
+    "lastName": "kub",
+    "email": "jobza_eiei@gmail.com",
+    "password": "Job123456789"
+  },
+  "invalid_lastname_empty": {
+    "firstName": "job",
+    "lastName": "",
+    "email": "jobza_eiei@gmail.com",
+    "password": "Job123456789"
+  },
+  "invalid_email_empty": {
+    "firstName": "job",
+    "lastName": "kub",
+    "email": "",
+    "password": "Job123456789"
+  },
+  "invalid_password_empty": {
+    "firstName": "job",
+    "lastName": "kub",
+    "email": "jobza_eiei@gmail.com",
+    "password": ""
+  },
+  "invalid_email_format": {
+    "firstName": "job",
+    "lastName": "kub",
+    "email": "jobza_eieigmail.com",
+    "password": "Job123456789"
+  },
+  "invalid_firstname_contains_special_char": {
+    "firstName": "Job###",
+    "lastName": "kub",
+    "email": "jobza_eiei@gmail.com",
+    "password": "Job123456789"
+  },
+  "invalid_lastname_contains_special_char": {
+    "firstName": "job",
+    "lastName": "kub_eiei__",
+    "email": "jobza_eiei@gmail.com",
+    "password": "Job123456789"
+  },
+  "invalid_password_no_letter": {
+    "firstName": "job",
+    "lastName": "kub",
+    "email": "jobza_eiei@gmail.com",
+    "password": "123456789123"
+  },
+  "invalid_password_no_uppercase": {
+    "firstName": "job",
+    "lastName": "kub",
+    "email": "jobza_eiei@gmail.com",
+    "password": "job123456789"
+  },
+  "invalid_password_no_lowercase": {
+    "firstName": "job",
+    "lastName": "kub",
+    "email": "jobza_eiei@gmail.com",
+    "password": "JOB123456789"
+  },
+  "invalid_password_no_numbers": {
+    "firstName": "job",
+    "lastName": "kub",
+    "email": "jobza_eiei@gmail.com",
+    "password": "JobJobJobJob"
+  },
+  "invalid_password_contains_spaces": {
+    "firstName": "job",
+    "lastName": "kub",
+    "email": "jobza_eiei@gmail.com",
+    "password": "job 123456789"
+  },
+  "invalid_password_contains_emoji": {
+    "firstName": "job",
+    "lastName": "kub",
+    "email": "jobza_eiei@gmail.com",
+    "password": "😊Job123456789"
+  },
+  "invalid_password_less_than_12": {
+    "firstName": "job",
+    "lastName": "kub",
+    "email": "jobza_eiei@gmail.com",
+    "password": "Job12345"
+  },
+  "invalid_missing_checkbox": {
+    "firstName": "job",
+    "lastName": "kub",
+    "email": "jobza_eiei@gmail.com",
+    "password": "Job123456789"
+  }
+}
